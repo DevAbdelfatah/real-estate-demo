@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-l="ar" data-slug="real-estate-demo" data-title-ar="مسكن | عقارات" data-title-en="Maskan | Real estate">
+<head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسكن | عقارات</title>
+<meta name="description" content="موقع عقارات للبيع والإيجار | Bilingual real-estate listings site">
+<meta name="theme-color" content="#16202b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;min-height:100vh}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+html[data-l=en] [lang=ar],html[data-l=ar] [lang=en]{display:none!important}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--bg:#f5f4f0;--card:#fff;--ink:#16202b;--mut:#6b7683;--line:#e3e1da;--ac:#1f5c4d;--gold:#b88a3e}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 'Cairo','Inter',sans-serif}
+html[data-l=en] body{font-family:'Inter','Cairo',sans-serif}
+header{background:var(--ink);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}.logo i{width:30px;height:30px;border:2px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:15px}
+.lt{height:36px;padding-inline:14px;border:1px solid #3a4655;border-radius:8px;font-weight:700;font-size:13px;color:#e9d9b8}
+.hero{background:var(--ink);color:#fff;padding-block:30px 78px}
+.hero h1{font-size:clamp(30px,8vw,52px);line-height:1.2;font-weight:800;max-width:18ch}.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#aab5c2;margin-top:12px;max-width:46ch}
+.sbox{margin-top:-52px;position:relative;background:var(--card);border-radius:20px;padding:16px;box-shadow:0 18px 40px rgba(22,32,43,.14);display:grid;gap:12px}
+@media(min-width:760px){.sbox{grid-template-columns:repeat(3,1fr) auto;align-items:end}}
+.fl{display:grid;gap:5px}.fl label{font-size:12.5px;font-weight:700;color:var(--mut)}
+.fl select{height:48px;border:1.5px solid var(--line);border-radius:12px;padding-inline:12px;background:#fff;width:100%;outline:0}
+.go{height:48px;padding-inline:26px;border-radius:12px;background:var(--ac);color:#fff;font-weight:800}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-block:30px 12px}
+.hd h2{font-size:24px;line-height:1.3}.hd span{color:var(--mut);font-size:14px;white-space:nowrap}
+.grid{display:grid;gap:16px;padding-bottom:20px}@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+.l{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.im{aspect-ratio:16/10;position:relative}.im svg{width:100%;height:100%;display:block}
+.tag{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:rgba(22,32,43,.86);color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:99px}
+.tag.s{background:var(--gold)}
+.fv{position:absolute;inset-block-start:10px;inset-inline-end:10px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:#9aa3ad}.fv.on{color:#d1344d}.fv svg{width:18px;height:18px;fill:currentColor}
+.bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pr{font-size:20px;font-weight:800;color:var(--ac);line-height:1.3;white-space:nowrap}.pr small{font-size:13px;color:var(--mut);font-weight:500}
+.bd h3{font-size:16px;line-height:1.4}.loc{font-size:13.5px;color:var(--mut)}
+.sp{display:flex;gap:0;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);margin-top:12px}
+.sp div{flex:1;text-align:center;font-size:13px;color:var(--mut);line-height:1.4}.sp div+div{border-inline-start:1px solid var(--line)}.sp b{display:block;color:var(--ink);font-size:16px}
+.em{padding:50px 0;text-align:center;color:var(--mut);grid-column:1/-1}
+.agent{background:var(--ac);color:#fff;border-radius:24px;padding:26px 22px;margin-block:20px 40px;display:grid;gap:14px}
+@media(min-width:760px){.agent{grid-template-columns:1fr auto;align-items:center;padding:32px}}
+.agent h2{font-size:24px;line-height:1.35}.agent p{color:#bfe0d6}
+.agent a{display:inline-flex;height:50px;padding-inline:26px;align-items:center;justify-content:center;background:var(--gold);color:#16202b;font-weight:800;border-radius:12px}
+footer{border-top:1px solid var(--line);padding-block:24px;text-align:center;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar"><div class="logo"><i>م</i><span><span lang="ar">مسكن</span><span lang="en">Maskan</span></span></div><button class="lt" type="button"><span lang="ar">EN</span><span lang="en">عربي</span></button></div></header>
+<section class="hero"><div class="wrap"><h1><span lang="ar">لاقي بيتك <em>الجاي</em> بسهولة</span><span lang="en">Find your <em>next</em> home with ease</span></h1><p><span lang="ar">وحدات للبيع والإيجار في الإسكندرية والقاهرة والجيزة، بصور وأسعار واضحة.</span><span lang="en">Homes for sale and rent in Alexandria, Cairo and Giza, with clear photos and prices.</span></p></div></section>
+<main class="wrap"><div class="sbox">
+<div class="fl"><label for="fa"><span lang="ar">النوع</span><span lang="en">Offer</span></label><select id="fa"><option value="all" data-ar="الكل" data-en="All">الكل</option><option value="sale" data-ar="للبيع" data-en="For sale">للبيع</option><option value="rent" data-ar="للإيجار" data-en="For rent">للإيجار</option></select></div>
+<div class="fl"><label for="ft"><span lang="ar">الوحدة</span><span lang="en">Property</span></label><select id="ft"><option value="all" data-ar="الكل" data-en="All">الكل</option><option value="apt" data-ar="شقق" data-en="Apartments">شقق</option><option value="vil" data-ar="فيلات" data-en="Villas">فيلات</option><option value="off" data-ar="مكاتب" data-en="Offices">مكاتب</option></select></div>
+<div class="fl"><label for="fb"><span lang="ar">غرف النوم</span><span lang="en">Bedrooms</span></label><select id="fb"><option value="0" data-ar="أي عدد" data-en="Any">أي عدد</option><option value="2" data-ar="2+" data-en="2+">2+</option><option value="3" data-ar="3+" data-en="3+">3+</option><option value="4" data-ar="4+" data-en="4+">4+</option></select></div>
+<button class="go" id="go" type="button"><span lang="ar">ابحث</span><span lang="en">Search</span></button></div>
+<div class="hd"><h2><span lang="ar">وحدات مميزة</span><span lang="en">Featured homes</span></h2><span id="cnt"></span></div>
+<div class="grid" id="g"></div>
+<div class="agent"><div><h2><span lang="ar">عايز تبيع أو تأجر؟</span><span lang="en">Selling or renting?</span></h2><p><span lang="ar">سجّل وحدتك وفريقنا يصورها ويعرضها.</span><span lang="en">List your property and our team shoots and publishes it.</span></p></div><a href="#"><span lang="ar">كلّم مستشار</span><span lang="en">Talk to an advisor</span></a></div>
+</main><footer><span lang="ar">موقع عقارات تجريبي · الوحدات والأسعار خيالية</span><span lang="en">Demo real-estate site · listings and prices are fictional</span></footer>
+
+<script>(function(){var h=document.documentElement,K='lang-'+h.dataset.slug;
+function set(l,save){h.dataset.l=l;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';if(save){try{localStorage.setItem(K,l)}catch(e){}}
+document.title=h.getAttribute('data-title-'+l)||document.title;
+document.querySelectorAll('[data-ph-ar]').forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+l)});
+document.querySelectorAll('option[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+document.dispatchEvent(new CustomEvent('langchange',{detail:l}))}
+var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var q=location.hash.replace('#','');var l0=(q=='en'||q=='ar')?q:(s||((navigator.language||'ar').slice(0,2)=='ar'?'ar':'en'));
+window.__setLang=set;set(l0,false);
+document.querySelectorAll('.lt').forEach(function(b){b.addEventListener('click',function(){set(h.dataset.l=='ar'?'en':'ar',true)})})})();
+window.T=function(o){return '<span lang="ar">'+o[0]+'</span><span lang="en">'+o[1]+'</span>'};
+
+var D=[{"t": "apt", "n": ["شقة ٣ غرف على البحر", "3-bedroom sea-view apartment"], "l": ["سان ستيفانو، الإسكندرية", "San Stefano, Alexandria"], "p": 6200000, "b": 3, "ba": 2, "a": "sale", "m": 185, "c1": "#7fb3c4", "c2": "#1f5c4d", "i": 0}, {"t": "vil", "n": ["فيلا مستقلة بحديقة", "Detached villa with garden"], "l": ["التجمع الخامس، القاهرة", "Fifth Settlement, Cairo"], "p": 14500000, "b": 5, "ba": 4, "a": "sale", "m": 420, "c1": "#d9c49a", "c2": "#8a5a2b", "i": 1}, {"t": "apt", "n": ["شقة غرفتين للإيجار", "2-bedroom apartment for rent"], "l": ["سموحة، الإسكندرية", "Smouha, Alexandria"], "p": 14000, "b": 2, "ba": 1, "a": "rent", "m": 110, "c1": "#b9c7a8", "c2": "#3f5a4b", "i": 2}, {"t": "off", "n": ["مكتب إداري ١٢٠ م", "120 m² office space"], "l": ["سيدي جابر، الإسكندرية", "Sidi Gaber, Alexandria"], "p": 22000, "b": 0, "ba": 2, "a": "rent", "m": 120, "c1": "#aab5c2", "c2": "#16202b", "i": 3}, {"t": "vil", "n": ["تاون هاوس في كمبوند", "Townhouse in a compound"], "l": ["الشيخ زايد، الجيزة", "Sheikh Zayed, Giza"], "p": 9800000, "b": 4, "ba": 3, "a": "sale", "m": 260, "c1": "#e3b8a0", "c2": "#9c4a3a", "i": 4}, {"t": "apt", "n": ["ستوديو مفروش", "Furnished studio"], "l": ["العجمي، الإسكندرية", "Agami, Alexandria"], "p": 9000, "b": 1, "ba": 1, "a": "rent", "m": 55, "c1": "#c9b8d6", "c2": "#5d4a7a", "i": 5}],fav={};
+function ar(){return document.documentElement.dataset.l=='ar'}
+function num(n){n=String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');return ar()?n.replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]}).replace(/,/g,'٬'):n}
+function art(x){var h=x.t=='vil'?'<path d="M30 78V48l22-18 22 18v30z" fill="%s"/><path d="M26 50l26-22 26 22" stroke="#fff" stroke-width="3" fill="none"/><rect x="46" y="58" width="12" height="20" fill="rgba(255,255,255,.7)"/>':x.t=='off'?'<rect x="34" y="20" width="36" height="58" fill="%s"/><g fill="rgba(255,255,255,.65)"><rect x="40" y="28" width="8" height="8"/><rect x="56" y="28" width="8" height="8"/><rect x="40" y="44" width="8" height="8"/><rect x="56" y="44" width="8" height="8"/><rect x="40" y="60" width="8" height="8"/><rect x="56" y="60" width="8" height="8"/></g>':'<rect x="28" y="30" width="48" height="48" fill="%s"/><g fill="rgba(255,255,255,.7)"><rect x="35" y="38" width="9" height="9"/><rect x="60" y="38" width="9" height="9"/><rect x="35" y="56" width="9" height="9"/><rect x="60" y="56" width="9" height="9"/></g>';
+ return '<svg viewBox="0 0 104 90" preserveAspectRatio="xMidYMid slice"><rect width="104" height="90" fill="'+x.c1+'"/><circle cx="84" cy="18" r="10" fill="rgba(255,255,255,.55)"/><rect y="78" width="104" height="12" fill="rgba(0,0,0,.14)"/>'+h.replace(/%s/g,x.c2)+'</svg>'}
+var q={a:'all',t:'all',b:0};
+function render(){
+ var r=D.filter(function(x){return (q.a=='all'||x.a==q.a)&&(q.t=='all'||x.t==q.t)&&x.b>=q.b});
+ document.getElementById('cnt').innerHTML=T([num(r.length)+' نتيجة',r.length+' results']);
+ document.getElementById('g').innerHTML=r.map(function(x){var cu=ar()?'ج.م':'EGP';
+  return '<article class="l"><div class="im">'+art(x)+'<span class="tag'+(x.a=='rent'?' s':'')+'">'+T(x.a=='sale'?['للبيع','For sale']:['للإيجار','For rent'])+'</span><button class="fv'+(fav[x.i]?' on':'')+'" data-f="'+x.i+'" aria-label="save"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.4-8-11a4.5 4.5 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 5.600-8 11-8 11z"/></svg></button></div><div class="bd"><div class="pr">'+num(x.p)+' <small>'+cu+(x.a=='rent'?(ar()?' / شهر':' / month'):'')+'</small></div><h3>'+T(x.n)+'</h3><div class="loc">'+T(x.l)+'</div><div class="sp"><div><b>'+(x.b?num(x.b):'-')+'</b>'+T(['غرف','Beds'])+'</div><div><b>'+num(x.ba)+'</b>'+T(['حمامات','Baths'])+'</div><div><b>'+num(x.m)+'</b>'+T(['م²','m²'])+'</div></div></div></article>'}).join('')||'<p class="em">'+T(['مفيش وحدات بالمواصفات دي','No homes match these filters'])+'</p>'}
+document.getElementById('go').addEventListener('click',function(){q.a=fa.value;q.t=ft.value;q.b=+fb.value;render()});
+['fa','ft','fb'].forEach(function(i){document.getElementById(i).addEventListener('change',function(){q.a=fa.value;q.t=ft.value;q.b=+fb.value;render()})});
+document.addEventListener('click',function(e){var t=e.target.closest('[data-f]');if(t){fav[t.dataset.f]=!fav[t.dataset.f];render()}});
+document.addEventListener('langchange',render);render();
+</script>
+</body></html>
